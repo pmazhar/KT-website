@@ -1,0 +1,304 @@
+/* Koja Travels — home page.
+   The legal pages (privacy, terms, contact) keep style.css. */
+
+:root {
+  --teal: #274c55;
+  --teal-deep: #1b4851;
+  --sun: #f9f5b6;
+  --yellow: #fff233;
+  --cream: #f6f6ee;
+  --ink: #1e1e1e;
+  --muted: #5d6b6f;
+  --on-teal-muted: rgba(255, 255, 255, 0.78);
+  --radius: 22px;
+  --wrap: 1120px;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+
+.wrap {
+  width: 100%;
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ── Nav ─────────────────────────────────────────── */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(39, 76, 85, 0.94);
+  backdrop-filter: saturate(160%) blur(10px);
+  -webkit-backdrop-filter: saturate(160%) blur(10px);
+}
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 68px;
+}
+.nav-logo img { width: 76px; height: auto; }
+.nav-cta {
+  background: var(--sun);
+  color: var(--teal);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 9px 18px;
+  border-radius: 999px;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+.nav-cta:hover { background: #fff; transform: translateY(-1px); }
+
+/* ── Hero ────────────────────────────────────────── */
+.hero {
+  background: var(--teal);
+  color: #fff;
+  overflow: hidden;
+}
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: end;
+  gap: 48px;
+  padding-top: 72px;
+}
+.hero-copy {
+  padding-bottom: 96px;
+  animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes float {
+  50% { transform: translateY(-10px); }
+}
+
+/* Scroll reveal — only once the script has opted in. */
+.js-reveal .reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.js-reveal .reveal.is-in { opacity: 1; transform: none; }
+.eyebrow {
+  margin: 0 0 14px;
+  color: var(--sun);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.hero h1 {
+  margin: 0 0 20px;
+  font-size: clamp(2.5rem, 5.4vw, 4.1rem);
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.lead {
+  margin: 0 0 34px;
+  max-width: 30rem;
+  font-size: 1.125rem;
+  color: var(--on-teal-muted);
+}
+.store-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px 20px;
+}
+.soon {
+  font-size: 14px;
+  color: var(--on-teal-muted);
+}
+
+.hero-shot {
+  justify-self: center;
+  width: min(100%, 400px);
+}
+.hero-shot img {
+  width: 100%;
+  animation: rise 0.9s 0.15s cubic-bezier(0.2, 0.7, 0.2, 1) both,
+             float 6s 1.2s ease-in-out infinite;
+  border-radius: var(--radius) var(--radius) 0 0;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.28);
+}
+
+/* App Store button, in the style of Apple's black badge. */
+.app-store {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 54px;
+  padding: 0 20px 0 16px;
+  background: #000;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 12px;
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.app-store:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+}
+.app-store svg { width: 26px; height: 26px; flex: none; }
+.app-store span {
+  display: flex;
+  flex-direction: column;
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+}
+.app-store small {
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+.app-store-dark { border-color: #000; }
+
+/* ── Screens ─────────────────────────────────────── */
+.screens { padding: 96px 0 104px; overflow: hidden; }
+.section-title {
+  margin: 0 0 10px;
+  text-align: center;
+  color: var(--teal);
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.section-sub {
+  margin: 0 auto 52px;
+  max-width: 34rem;
+  text-align: center;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+/* Two identical tracks side by side, both sliding left by their own width:
+   when the first has gone, the second is exactly where it started. */
+.marquee {
+  display: flex;
+  width: max-content;
+  --shot: 250px;
+  --gap: 22px;
+}
+.marquee:hover .marquee-track { animation-play-state: paused; }
+.marquee-track {
+  display: flex;
+  gap: var(--gap);
+  margin: 0;
+  padding: 0 var(--gap) 0 0;
+  list-style: none;
+  animation: drift 48s linear infinite;
+}
+.marquee-track li {
+  flex: none;
+  width: var(--shot);
+}
+.marquee-track img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 1px 2px rgba(39, 76, 85, 0.08), 0 14px 34px rgba(39, 76, 85, 0.16);
+}
+@keyframes drift {
+  to { transform: translateX(-100%); }
+}
+
+/* ── Call to action ──────────────────────────────── */
+.cta { background: var(--sun); }
+.cta-inner {
+  padding-top: 84px;
+  padding-bottom: 88px;
+  text-align: center;
+}
+.cta h2 {
+  margin: 0 auto 10px;
+  max-width: 22ch;
+  color: var(--teal);
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.cta p {
+  margin: 0 0 30px;
+  color: var(--teal);
+  opacity: 0.8;
+}
+
+/* ── Footer ──────────────────────────────────────── */
+.footer {
+  background: var(--teal);
+  color: var(--on-teal-muted);
+}
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px 32px;
+  padding-top: 34px;
+  padding-bottom: 34px;
+  font-size: 14px;
+}
+.footer-inner img { width: 58px; height: auto; }
+.footer-nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.footer-nav a { color: var(--sun); text-decoration: none; }
+.footer-nav a:hover { text-decoration: underline; }
+.copyright { margin: 0; }
+
+/* ── Responsive ──────────────────────────────────── */
+@media (max-width: 760px) {
+  .hero-inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding-top: 48px;
+    text-align: center;
+  }
+  .hero-copy { padding-bottom: 0; }
+  .lead { margin-left: auto; margin-right: auto; }
+  .store-row { justify-content: center; flex-direction: column; }
+  .hero-shot { width: min(82%, 340px); }
+  .screens { padding: 72px 0 80px; }
+  .section-sub { margin-bottom: 40px; }
+  .marquee { --shot: 190px; --gap: 16px; }
+  .footer-inner { flex-direction: column; text-align: center; }
+  .footer-nav { justify-content: center; }
+}
+
+/* Reduced motion: no drifting or floating — the screens become a strip
+   you can swipe through. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  .marquee {
+    width: auto;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 0 24px 12px;
+  }
+  .marquee-track li { scroll-snap-align: center; }
+  .marquee-track[aria-hidden="true"] { display: none; }
+}

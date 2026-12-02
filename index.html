@@ -1,73 +1,134 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Koja Travels</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Koja Travels — Start with where</title>
+  <meta name="description" content="Discover destinations matched to you, plan trips with friends on shared trip boards, and keep track of everywhere you've been. Koja Travels for iPhone.">
+  <meta name="theme-color" content="#274C55">
+
+  <!-- Safari on iPhone shows its "Open / Get" banner for the app. -->
+  <meta name="apple-itunes-app" content="app-id=6777072715">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Koja Travels">
+  <meta property="og:title" content="Koja Travels — Start with where">
+  <meta property="og:description" content="Discover destinations, plan with friends, and keep your favorite finds together.">
+  <meta property="og:url" content="https://kojatravels.com/">
+  <meta property="og:image" content="https://kojatravels.com/assets/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
 
-<main class="container">
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="/" class="nav-logo" aria-label="Koja Travels home">
+        <img src="assets/koja-logo.svg" alt="koja" width="76" height="40">
+      </a>
+      <a class="nav-cta" href="https://apps.apple.com/app/id6777072715">Get the app</a>
+    </div>
+  </header>
 
-    <img src="logo.png" alt="Koja Travels Logo" class="logo">
-
-    <h1>Koja Travels</h1>
-
-    <h2>Start with Where</h2>
-
-    <p class="description">
-        Discover destinations, coordinate trips with friends, and prepare for your next life-changing adventure.
-    </p>
-
-    <section class="about">
-        <h3>About Koja</h3>
-
-        <p>
-            Koja is a social travel discovery and planning platform that helps travelers uncover destinations,
-            coordinate trips with friends, and prepare for their next life-changing adventure.
-        </p>
-
-        <p>
-            We created Koja because we love travel and believe discovering the world should feel exciting—not overwhelming.
-        </p>
-
-        <p>
-            Today's travelers are surrounded by endless content, conflicting recommendations, and more information than ever before.
-            Finding the right destination, planning a trip with friends, and understanding where to go next can quickly become exhausting.
-        </p>
-
-        <p>
-            Our mission is to make travel discovery and planning simpler, more trustworthy, and more accessible.
-            By bringing together recommendations, destination insights, and collaborative trip planning in one place,
-            Koja helps travelers spend less time searching and more time exploring.
-        </p>
-
-        <p>
-            Whether you're planning a weekend getaway or your next life-changing adventure, we want to help you
-            travel with confidence using information and recommendations from sources you trust.
-        </p>
-
-        <p>
-            Koja Travels is launching soon on iOS, with Android support planned for a future release.
-        </p>
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Social travel planning</p>
+          <h1>Start with where.<br>Go from there.</h1>
+          <p class="lead">
+            Discover destinations matched to you, plan the trip with friends,
+            and keep every good find in one place.
+          </p>
+          <div class="store-row">
+            <a class="app-store" href="https://apps.apple.com/app/id6777072715" aria-label="Download Koja Travels on the App Store">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+              <span><small>Download on the</small>App Store</span>
+            </a>
+            <span class="soon">Android coming soon</span>
+          </div>
+        </div>
+        <div class="hero-shot">
+          <img src="assets/explore.jpg" alt="The Koja Explore globe showing where friends are travelling" width="720" height="1119">
+        </div>
+      </div>
     </section>
 
-    <footer class="footer-links">
-    <div class="footer-nav">
+    <!-- Screens -->
+    <section class="screens" id="screens">
+      <div class="wrap reveal">
+        <h2 class="section-title">Less planning. More going.</h2>
+        <p class="section-sub">From "where should we go?" to a trip you're excited about.</p>
+      </div>
+      <div class="marquee">
+        <ul class="marquee-track">
+          <li><img src="assets/screen-start-with-where.jpg" alt="Start with where. Go from there — the Explore globe" loading="lazy" width="640" height="1387"></li>
+          <li><img src="assets/screen-find-your-somewhere.jpg" alt="Find your kind of somewhere — destinations matched to you" loading="lazy" width="640" height="1387"></li>
+          <li><img src="assets/screen-your-days-mapped.jpg" alt="Less planning, more going — your days mapped out" loading="lazy" width="640" height="1387"></li>
+          <li><img src="assets/screen-good-finds.jpg" alt="Good finds, all in one place — saved stays, food and sights" loading="lazy" width="640" height="1387"></li>
+          <li><img src="assets/screen-plan-with-friends.jpg" alt="Plan it with friends — shared trip boards" loading="lazy" width="640" height="1387"></li>
+          <li><img src="assets/screen-your-world.jpg" alt="Your world, a little bigger — countries you have been to" loading="lazy" width="640" height="1387"></li>
+        </ul>
+        <!-- Second copy makes the loop seamless; hidden from screen readers. -->
+        <ul class="marquee-track" aria-hidden="true">
+          <li><img src="assets/screen-start-with-where.jpg" alt="" loading="lazy" width="640" height="1387"></li>
+          <li><img src="assets/screen-find-your-somewhere.jpg" alt="" loading="lazy" width="640" height="1387"></li>
+          <li><img src="assets/screen-your-days-mapped.jpg" alt="" loading="lazy" width="640" height="1387"></li>
+          <li><img src="assets/screen-good-finds.jpg" alt="" loading="lazy" width="640" height="1387"></li>
+          <li><img src="assets/screen-plan-with-friends.jpg" alt="" loading="lazy" width="640" height="1387"></li>
+          <li><img src="assets/screen-your-world.jpg" alt="" loading="lazy" width="640" height="1387"></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Closing call to action -->
+    <section class="cta">
+      <div class="wrap cta-inner reveal">
+        <h2>Your next great trip starts with where.</h2>
+        <p>Free on iPhone and iPad. Android is on the way.</p>
+        <a class="app-store app-store-dark" href="https://apps.apple.com/app/id6777072715" aria-label="Download Koja Travels on the App Store">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+          <span><small>Download on the</small>App Store</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <img src="assets/koja-logo.svg" alt="koja" width="58" height="31">
+      <nav class="footer-nav" aria-label="Legal">
         <a href="privacy.html">Privacy Policy</a>
-        <span>•</span>
         <a href="terms.html">Terms of Service</a>
-        <span>•</span>
         <a href="contact.html">Contact Us</a>
+      </nav>
+      <p class="copyright">© 2026 Koja Travels LLC</p>
     </div>
+  </footer>
 
-    <div class="footer-copyright">
-        © 2026 Koja Travels LLC
-    </div>
-</footer>
-
-</main>
+  <script>
+    // Fade sections in as they scroll into view. Without JS (or with
+    // reduced motion) everything is simply visible.
+    (function () {
+      if (!('IntersectionObserver' in window)) return;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      document.documentElement.classList.add('js-reveal');
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.15 });
+      document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+    })();
+  </script>
 
 </body>
 </html>
