@@ -265,6 +265,9 @@ a { color: inherit; }
 .footer-nav a { color: var(--sun); text-decoration: none; }
 .footer-nav a:hover { text-decoration: underline; }
 .copyright { margin: 0; }
+.footer-social { color: var(--sun); display: inline-flex; }
+.footer-social svg { width: 22px; height: 22px; }
+.footer-social:hover { opacity: 0.8; }
 
 /* ── Responsive ──────────────────────────────────── */
 @media (max-width: 760px) {
